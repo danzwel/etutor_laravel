@@ -1,0 +1,102 @@
+/* Student Dashboard Styles */
+
+.bg-gradient-primary {
+    background: linear-gradient(135deg, var(--primary-color), #1e5a99) !important;
+}
+
+/* Tutor Search Styles */
+.search-filters {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    position: sticky;
+    top: 100px;
+}
+
+.search-filters .form-label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.tutor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.tutor-card {
+    transition: var(--transition);
+}
+
+.tutor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.tutor-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Price Range Slider */
+input[type="range"] {
+    width: 100%;
+}
+
+.price-value {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Booking Form */
+.booking-summary {
+    background: linear-gradient(135deg, var(--primary-color), #1e5a99);
+    color: white;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    position: sticky;
+    top: 100px;
+}
+
+.booking-summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.booking-summary-item:last-child {
+    border-bottom: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+/* Review Form */
+.review-stars {
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.review-stars i {
+    color: #ddd;
+    transition: var(--transition);
+}
+
+.review-stars i.active,
+.review-stars i:hover {
+    color: #ffc107;
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-light);
+}
+
+.no-results i {
+    font-size: 4rem;
+    opacity: 0.5;
+}

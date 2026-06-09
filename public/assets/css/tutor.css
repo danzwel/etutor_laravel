@@ -1,0 +1,12 @@
+/* Tutor Dashboard Styles */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, var(--primary-color), #1e5a99) !important;
+}
+.review-item {
+    transition: var(--transition);
+}
+.review-item:hover {
+    background-color: rgba(0,0,0,0.02);
+    padding: 0.5rem;
+    border-radius: 8px;
+}

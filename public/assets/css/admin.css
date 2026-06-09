@@ -1,0 +1,133 @@
+/* Admin Dashboard Styles */
+
+.stat-icon {
+    opacity: 0.7;
+}
+
+.stat-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+/* DataTables Styling */
+.dataTables_wrapper {
+    padding: 1rem;
+}
+
+.dataTables_filter input {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    margin-left: 0.5rem;
+}
+
+.dataTables_length select {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0.5rem;
+    margin: 0 0.5rem;
+}
+
+/* Table Styling */
+.table-responsive {
+    overflow-x: auto;
+}
+
+#tutorsTable,
+#usersTable {
+    width: 100% !important;
+}
+
+#tutorsTable td,
+#usersTable td {
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+#tutorsTable th,
+#usersTable th {
+    white-space: nowrap;
+}
+
+/* Action Buttons */
+.btn-action {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+    margin: 0 0.15rem;
+    border-radius: 0.375rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    min-height: 36px;
+}
+
+.btn-action i {
+    font-size: 1rem;
+}
+
+/* Ensure actions column doesn't wrap */
+#tutorsTable tbody td:last-child,
+#usersTable tbody td:last-child {
+    white-space: nowrap;
+    min-width: 150px;
+}
+
+/* Modal Styling */
+.modal-header {
+    background: linear-gradient(135deg, var(--primary-color), #1e5a99);
+    color: white;
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+.modal-dialog {
+    max-width: 800px;
+}
+
+/* Status Filter Buttons */
+.filter-buttons .btn {
+    margin: 0.25rem;
+}
+
+/* Chart Container */
+canvas {
+    max-height: 300px !important;
+}
+
+/* Rating Stars */
+.rating-stars {
+    color: #ffc107;
+}
+
+.rating-stars i {
+    font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .btn-action {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+        min-width: 32px;
+        min-height: 32px;
+    }
+    
+    .filter-buttons {
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
