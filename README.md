@@ -41,9 +41,9 @@ http://localhost/etutor_laravel/public/register.php
 
 ## Akun testing
 
-- Admin: `admin` / `123456`
-- Tutor: `tutor1` / `123456`
-- Siswa: `siswa1` / `123456`
+- Admin: `admin` / `1234567`
+- Tutor: `tutor1` / `1234567`
+- Siswa: `wahyu` / `1234567`
 
 ## Catatan Laravel
 
